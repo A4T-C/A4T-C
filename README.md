@@ -66,13 +66,13 @@ Klipper macros, printer configs, and the Mosaic tools will live in a separate re
 
 ## Files
 
-Current version: **BETA v4**. See [CHANGELOG.md](CHANGELOG.md) for what changed.
+Current version: **BETA v5**. See [CHANGELOG.md](CHANGELOG.md) for what changed.
 
 ### CAD (STEP AP214)
 
 | Path | Contents |
 | --- | --- |
-| [`CAD/A4T-C_Assembly_v4.step.zip`](CAD/A4T-C_Assembly_v4.step.zip) | Full assembly: main body plus the Rapido, TZ v6 / Dragon HF and X1C hotend variants. Zipped because the STEP file is larger than GitHub's 100 MB limit |
+| [`CAD/A4T-C_Assembly_v5.step.zip`](CAD/A4T-C_Assembly_v5.step.zip) | Full assembly: main body plus the Rapido, TZ v6 / Dragon HF and X1C hotend variants. Zipped because the STEP file is larger than GitHub's 100 MB limit |
 
 ### Printable parts
 
@@ -92,7 +92,7 @@ Current version: **BETA v4**. See [CHANGELOG.md](CHANGELOG.md) for what changed.
 
 ## Bill of materials
 
-The BOM for BETA v4 is in **[BOM.md](BOM.md)**. It has two lists:
+The BOM for BETA v5 is in **[BOM.md](BOM.md)**. It has two lists:
 
 - **Main toolhead:** the main body **plus one complete hotend tool**.
 - **Additional toolhead:** one more hotend tool. Repeat it for each extra tool.

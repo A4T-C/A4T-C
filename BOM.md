@@ -1,7 +1,7 @@
-# A4T-C Bill of Materials (BETA v4)
+# A4T-C Bill of Materials (BETA v5)
 
 The initial BOM was created by Discord user **kral_pivex** as a [Google Sheet](https://docs.google.com/spreadsheets/d/1BpOGoed5-w5looXP_i0q-_DWB_vuSzNozRO246CXfhI/edit?gid=0#gid=0). Thank you!
-This file is the BOM for BETA v4. It is based on that sheet, with the BETA v4 changes applied.
+This file is the BOM for BETA v5. It is based on that sheet, with the BETA v5 changes applied.
 
 There are two lists:
 

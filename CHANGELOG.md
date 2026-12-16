@@ -2,10 +2,10 @@
 
 All notable changes to the A4T-C hardware are listed here, newest first.
 
-## BETA v4, update 2026-12-16
+## BETA v5
 
 > [!IMPORTANT]
-> The coupling changed on both sides. Reprint the main module **and** all hotend mounts together. Do not mix them with parts from before this update.
+> The coupling changed on both sides. Reprint the main module **and** all hotend mounts together. Do not mix them with BETA v4 or older parts.
 
 ### Changed
 
@@ -13,7 +13,7 @@ All notable changes to the A4T-C hardware are listed here, newest first.
 - **Angled coupling.** The two lower coupling seats are now tilted by 15°.
 - **More forgiving assembly.** Small adjustments across the main body and hotend mounts increase the assembly tolerances.
 - **BOM:** the magnets and the coupling balls need a drop of CA glue (super glue).
-- **CAD is one full assembly again**, with all hotend variants: [`CAD/A4T-C_Assembly_v4.step.zip`](CAD/A4T-C_Assembly_v4.step.zip). It is zipped because the STEP file is larger than GitHub's 100 MB limit.
+- **CAD is one full assembly again**, with all hotend variants: [`CAD/A4T-C_Assembly_v5.step.zip`](CAD/A4T-C_Assembly_v5.step.zip). It is zipped because the STEP file is larger than GitHub's 100 MB limit.
 
 ### Removed
 
