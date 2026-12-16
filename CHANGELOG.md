@@ -2,6 +2,28 @@
 
 All notable changes to the A4T-C hardware are listed here, newest first.
 
+## BETA v4, update 2026-12-16
+
+> [!IMPORTANT]
+> The coupling changed on both sides. Reprint the main module **and** all hotend mounts together. Do not mix them with parts from before this update.
+
+### Changed
+
+- **Coupling magnets are now D8x3** instead of D6x3: 4 in the main module and 4 in each hotend mount. The dock magnets are unchanged. See [BOM.md](BOM.md).
+- **Angled coupling.** The two lower coupling seats are now tilted by 15°.
+- **More forgiving assembly.** Small adjustments across the main body and hotend mounts increase the assembly tolerances.
+- **BOM:** the magnets and the coupling balls need a drop of CA glue (super glue).
+- **CAD is one full assembly again**, with all hotend variants: [`CAD/A4T-C_Assembly_v4.step.zip`](CAD/A4T-C_Assembly_v4.step.zip). It is zipped because the STEP file is larger than GitHub's 100 MB limit.
+
+### Removed
+
+- The separate STEP files for the main body and the hotends. The full assembly replaces them.
+- `STL/Hotends/X1C/Hotend_Mount_X1C_Loose.stl`. Use `Hotend_Mount_X1C_Tight.stl`.
+
+### Tested
+
+- Rapido 2 HF hotend with N44SH coupling magnets.
+
 ## BETA v4
 
 ### Added
@@ -24,10 +46,10 @@ All notable changes to the A4T-C hardware are listed here, newest first.
 
 - **Tolerances revised** across the printed parts.
 - **CAD split into separate STEP files.** Instead of one full assembly, the CAD is now:
-  - [`CAD/A4T-C Main Body.step`](<CAD/A4T-C Main Body.step>): the main body
-  - [`CAD/Rapido_Hotend.step`](CAD/Rapido_Hotend.step): Rapido hotend variant
-  - [`CAD/TZ v6 Dragon HF Hotend.step`](<CAD/TZ v6 Dragon HF Hotend.step>): TZ v6 / Dragon HF hotend variant
-  - [`CAD/X1C Hotend.step`](<CAD/X1C Hotend.step>): X1C hotend variant
+  - `CAD/A4T-C Main Body.step`: the main body
+  - `CAD/Rapido_Hotend.step`: Rapido hotend variant
+  - `CAD/TZ v6 Dragon HF Hotend.step`: TZ v6 / Dragon HF hotend variant
+  - `CAD/X1C Hotend.step`: X1C hotend variant
 
 ### Removed
 

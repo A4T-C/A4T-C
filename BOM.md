@@ -36,7 +36,7 @@ Includes **one hotend**.
 | Qty | Part | Notes |
 | ---: | --- | --- |
 | 2 | D6x6 magnet **or** 4× D6x3 | Dock magnets |
-| 8 | D6x3 magnet | Coupling |
+| 8 | D8x3 magnet | Coupling. Tested with grade N44SH. Glue in with a drop of CA glue, see note 3 |
 
 ### Bearings
 
@@ -44,7 +44,7 @@ Includes **one hotend**.
 | ---: | --- | --- |
 | 1 | 623 bearing | |
 | 2 | MR63 2Z bearing | |
-| 3 | D4 ball bearing | |
+| 3 | D4 ball bearing | Coupling. Glue in with a drop of CA glue, see note 3 |
 
 ### Gears, shafts, spring
 
@@ -63,6 +63,12 @@ Includes **one hotend**.
 | Qty | Part | Notes |
 | ---: | --- | --- |
 | 12 | M3x4x5 heat insert | |
+
+### Consumables
+
+| Qty | Part | Notes |
+| ---: | --- | --- |
+| 1 | CA glue (super glue) | For the magnets and the coupling balls. See note 3 |
 
 ### Screws and nuts
 
@@ -105,14 +111,20 @@ One more hotend tool.
 
 | Qty | Part | Notes |
 | ---: | --- | --- |
-| 4 | D6x3 magnet | Coupling |
+| 4 | D8x3 magnet | Coupling. Tested with grade N44SH. Glue in with a drop of CA glue, see note 3 |
 | 2 | D6x6 magnet **or** 4× D6x3 | Dock magnets |
 
 ### Bearings
 
 | Qty | Part | Notes |
 | ---: | --- | --- |
-| 3 | D4 ball bearing | |
+| 3 | D4 ball bearing | Coupling. Glue in with a drop of CA glue, see note 3 |
+
+### Consumables
+
+| Qty | Part | Notes |
+| ---: | --- | --- |
+| 1 | CA glue (super glue) | For the magnets and the coupling balls. See note 3 |
 
 ### Screws and nuts
 
@@ -136,6 +148,7 @@ One more hotend tool.
 2. Example controller setups:
    - BTT Octopus + 4× EBB36 = 8 hotends
    - Any main board + Pulsar 3D Hydra = 8 hotends
+3. Secure every magnet and every D4 ball with **a drop of CA glue** (super glue). Check the polarity of the magnets before you glue them: the magnets in the hotend mount must attract the ones in the main module.
    
 
 Some of the gears and shafts are included in the LGX gear set.

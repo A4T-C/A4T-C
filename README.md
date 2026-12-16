@@ -66,18 +66,13 @@ Klipper macros, printer configs, and the Mosaic tools will live in a separate re
 
 ## Files
 
-| Path | Contents |
-| --- | --- |
 Current version: **BETA v4**. See [CHANGELOG.md](CHANGELOG.md) for what changed.
 
 ### CAD (STEP AP214)
 
 | Path | Contents |
 | --- | --- |
-| [`CAD/A4T-C Main Body.step`](<CAD/A4T-C Main Body.step>) | Main body |
-| [`CAD/Rapido_Hotend.step`](CAD/Rapido_Hotend.step) | Rapido hotend variant |
-| [`CAD/TZ v6 Dragon HF Hotend.step`](<CAD/TZ v6 Dragon HF Hotend.step>) | TZ v6 / Dragon HF hotend variant |
-| [`CAD/X1C Hotend.step`](<CAD/X1C Hotend.step>) | X1C hotend variant |
+| [`CAD/A4T-C_Assembly_v4.step.zip`](CAD/A4T-C_Assembly_v4.step.zip) | Full assembly: main body plus the Rapido, TZ v6 / Dragon HF and X1C hotend variants. Zipped because the STEP file is larger than GitHub's 100 MB limit |
 
 ### Printable parts
 
@@ -91,7 +86,7 @@ Current version: **BETA v4**. See [CHANGELOG.md](CHANGELOG.md) for what changed.
 | [`STL/Hotends/Rapido/`](STL/Hotends/Rapido) | Rapido hotend mount and cover |
 | [`STL/Hotends/Rapido/Multicolor Covers/`](<STL/Hotends/Rapido/Multicolor Covers>) | Multicolor Rapido covers T0–T4 (3MF) |
 | [`STL/Hotends/TZv6 and Dragon HF/`](<STL/Hotends/TZv6 and Dragon HF>) | TZ v6 / Dragon HF hotend mount and cover |
-| [`STL/Hotends/X1C/`](STL/Hotends/X1C) | X1C hotend mount (loose and tight fit) and cover |
+| [`STL/Hotends/X1C/`](STL/Hotends/X1C) | X1C hotend mount and cover |
 
 **Main body:** print everything in `Common/`, plus **one** main module / left cover pair: `LGX-HGX v1/Main gear 4mm pin/`, `LGX-HGX v1/Main gear 3mm pin/` (pick the one that matches your main gear's pin), or `HGX Lite/`. The HGX Lite parts replace only the main module and the left cover.
 
