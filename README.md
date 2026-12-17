@@ -84,7 +84,7 @@ Current version: **BETA v5**. See [CHANGELOG.md](CHANGELOG.md) for what changed.
 | [`STL/Main Body/HGX Lite/`](<STL/Main Body/HGX Lite>) | Main module and left cover with bearing, for the HGX Lite kit |
 | [`STL/Dock/`](STL/Dock) | Dock: arm, cable arm, docking mount, nozzle blocker mount |
 | [`STL/Hotends/Rapido/`](STL/Hotends/Rapido) | Rapido hotend mount and cover |
-| [`STL/Hotends/Rapido/Multicolor Covers/`](<STL/Hotends/Rapido/Multicolor Covers>) | Multicolor Rapido covers T0–T4 (3MF) |
+| [`STL/Hotends/Rapido/Multicolor Covers/`](<STL/Hotends/Rapido/Multicolor Covers>) | Multicolor Rapido covers T0–T7 (3MF) |
 | [`STL/Hotends/TZv6 and Dragon HF/`](<STL/Hotends/TZv6 and Dragon HF>) | TZ v6 / Dragon HF hotend mount and cover |
 | [`STL/Hotends/TZv6 and Dragon HF/Multicolor Covers/`](<STL/Hotends/TZv6 and Dragon HF/Multicolor Covers>) | Multicolor TZ v6 / Dragon HF covers T0–T7 (3MF) |
 | [`STL/Hotends/X1C/`](STL/Hotends/X1C) | X1C hotend mount and cover |
