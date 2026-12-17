@@ -7,6 +7,10 @@ All notable changes to the A4T-C hardware are listed here, newest first.
 > [!IMPORTANT]
 > The coupling changed on both sides. Reprint the main module **and** all hotend mounts together. Do not mix them with BETA v4 or older parts.
 
+### Added
+
+- **Multicolor covers for the TZ v6 / Dragon HF and X1C hotends.** Covers for tools T0–T7, in the same style as the Rapido ones, are in [`STL/Hotends/TZv6 and Dragon HF/Multicolor Covers/`](<STL/Hotends/TZv6 and Dragon HF/Multicolor Covers>) and [`STL/Hotends/X1C/Multicolor Covers/`](<STL/Hotends/X1C/Multicolor Covers>), as 3MF files. The cover uses filament 1 and the inlays use filament 2.
+
 ### Changed
 
 - **Coupling magnets are now D8x3** instead of D6x3: 4 in the main module and 4 in each hotend mount. The dock magnets are unchanged. See [BOM.md](BOM.md).

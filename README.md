@@ -86,7 +86,9 @@ Current version: **BETA v5**. See [CHANGELOG.md](CHANGELOG.md) for what changed.
 | [`STL/Hotends/Rapido/`](STL/Hotends/Rapido) | Rapido hotend mount and cover |
 | [`STL/Hotends/Rapido/Multicolor Covers/`](<STL/Hotends/Rapido/Multicolor Covers>) | Multicolor Rapido covers T0–T4 (3MF) |
 | [`STL/Hotends/TZv6 and Dragon HF/`](<STL/Hotends/TZv6 and Dragon HF>) | TZ v6 / Dragon HF hotend mount and cover |
+| [`STL/Hotends/TZv6 and Dragon HF/Multicolor Covers/`](<STL/Hotends/TZv6 and Dragon HF/Multicolor Covers>) | Multicolor TZ v6 / Dragon HF covers T0–T7 (3MF) |
 | [`STL/Hotends/X1C/`](STL/Hotends/X1C) | X1C hotend mount and cover |
+| [`STL/Hotends/X1C/Multicolor Covers/`](<STL/Hotends/X1C/Multicolor Covers>) | Multicolor X1C covers T0–T7 (3MF) |
 
 **Main body:** print everything in `Common/`, plus **one** main module / left cover pair: `LGX-HGX v1/Main gear 4mm pin/`, `LGX-HGX v1/Main gear 3mm pin/` (pick the one that matches your main gear's pin), or `HGX Lite/`. The HGX Lite parts replace only the main module and the left cover.
 
