@@ -151,7 +151,7 @@ The dock in [`STL/Dock/Single Extrusion/`](<STL/Dock/Single Extrusion>) mounts o
 | Instead of | Use | Notes |
 | --- | --- | --- |
 | 2× D6x6 magnet **or** 4× D6x3 (dock magnets) | 2× D6x3 magnet | Dock magnets, one on each side |
-| Nozzle blocker | 1× silicone plug 1/4" | Example: [Silicone Plugs 1/4"](https://www.amazon.com/dp/B0D573DQP7). No nozzle blocker mount is needed |
+| Nozzle blocker | 1× silicone plug 1/4" | Example: [Silicone Plugs 1/4"](https://www.amazon.com/dp/B0D573DQP7). It sits in the nozzle blocker mount of the single-extrusion dock |
 | D2F-L microswitch (dock endstop) | D2F-L microswitch **or** A4T-C dock PCB endstop switch | Either one fits the single-extrusion dock |
 
 ## Notes

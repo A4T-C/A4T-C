@@ -11,7 +11,7 @@ All notable changes to the A4T-C hardware are listed here, newest first.
 
 - **Multicolor covers for the TZ v6 / Dragon HF and X1C hotends.** Covers for tools T0–T7, in the same style as the Rapido ones, are in [`STL/Hotends/TZv6 and Dragon HF/Multicolor Covers/`](<STL/Hotends/TZv6 and Dragon HF/Multicolor Covers>) and [`STL/Hotends/X1C/Multicolor Covers/`](<STL/Hotends/X1C/Multicolor Covers>), as 3MF files. The cover uses filament 1 and the inlays use filament 2.
 - **Multicolor Rapido covers T5–T7**, next to the existing T0–T4 in [`STL/Hotends/Rapido/Multicolor Covers/`](<STL/Hotends/Rapido/Multicolor Covers>).
-- **Dock for a single extrusion.** A dock that mounts on one extrusion instead of two, in [`STL/Dock/Single Extrusion/`](<STL/Dock/Single Extrusion>): docking mount, arm and cable arm. The cable arm is the same part as in the two-extrusion dock. Its parts are in the [BOM](BOM.md#alternative-single-extrusion-dock).
+- **Dock for a single extrusion.** A dock that mounts on one extrusion instead of two, in [`STL/Dock/Single Extrusion/`](<STL/Dock/Single Extrusion>): docking mount top, docking mount adjuster, nozzle blocker mount, arm and cable arm. The cable arm is the same part as in the two-extrusion dock. Its parts are in the [BOM](BOM.md#alternative-single-extrusion-dock).
 
 ### Changed
 
