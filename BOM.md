@@ -8,6 +8,8 @@ There are two lists:
 - **[Main toolhead](#main-toolhead):** the main body (extruder, motor, gears) **plus one complete hotend tool**. Build this once.
 - **[Additional toolhead](#additional-toolhead):** one more hotend tool. Build one for each extra tool.
 
+Both lists use the dock for two extrusions. For the dock on a single extrusion, see [Alternative: single-extrusion dock](#alternative-single-extrusion-dock).
+
 Supported hotends: **Phaetus Rapido**, **Phaetus TZ V6**, **Dragon HF** (same mount as the TZ V6) and **X1C**.
 
 > [!IMPORTANT]
@@ -141,6 +143,16 @@ One more hotend tool.
 | 4 | ST D2.5x8 | |
 | 5 | M5 T-nut | |
 | 2 | M3 T-nut | |
+
+## Alternative: single-extrusion dock
+
+The dock in [`STL/Dock/Single Extrusion/`](<STL/Dock/Single Extrusion>) mounts on one extrusion instead of two. If you use it, change these rows in each list above, once per tool. Everything else stays the same, including the screws and T-nuts.
+
+| Instead of | Use | Notes |
+| --- | --- | --- |
+| 2× D6x6 magnet **or** 4× D6x3 (dock magnets) | 2× D6x3 magnet | Dock magnets, one on each side |
+| Nozzle blocker | 1× silicone plug 1/4" | Example: [Silicone Plugs 1/4"](https://www.amazon.com/dp/B0D573DQP7). No nozzle blocker mount is needed |
+| D2F-L microswitch (dock endstop) | D2F-L microswitch **or** A4T-C dock PCB endstop switch | Either one fits the single-extrusion dock |
 
 ## Notes
 
