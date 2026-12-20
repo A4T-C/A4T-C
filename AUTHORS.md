@@ -8,6 +8,7 @@
 ## Contributors
 
 - kral_pivex (Discord): created the initial [bill of materials](https://docs.google.com/spreadsheets/d/1BpOGoed5-w5looXP_i0q-_DWB_vuSzNozRO246CXfhI/edit?gid=0#gid=0), which [BOM.md](BOM.md) is based on
+- barracuda_aaa (Discord): reworked the [single-extrusion dock](<STL/Dock/Single Extrusion>) docking mount to make it easier to print
 
 ## Upstream: A4T toolhead
 

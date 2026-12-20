@@ -11,7 +11,7 @@ All notable changes to the A4T-C hardware are listed here, newest first.
 
 - **Multicolor covers for the TZ v6 / Dragon HF and X1C hotends.** Covers for tools T0–T7, in the same style as the Rapido ones, are in [`STL/Hotends/TZv6 and Dragon HF/Multicolor Covers/`](<STL/Hotends/TZv6 and Dragon HF/Multicolor Covers>) and [`STL/Hotends/X1C/Multicolor Covers/`](<STL/Hotends/X1C/Multicolor Covers>), as 3MF files. The cover uses filament 1 and the inlays use filament 2.
 - **Multicolor Rapido covers T5–T7**, next to the existing T0–T4 in [`STL/Hotends/Rapido/Multicolor Covers/`](<STL/Hotends/Rapido/Multicolor Covers>).
-- **Dock for a single extrusion.** A dock that mounts on one extrusion instead of two, in [`STL/Dock/Single Extrusion/`](<STL/Dock/Single Extrusion>): docking mount top, docking mount adjuster, nozzle blocker mount, arm and cable arm. The cable arm is the same part as in the two-extrusion dock. Its parts are in the [BOM](BOM.md#alternative-single-extrusion-dock).
+- **Dock for a single extrusion.** A dock that mounts on one extrusion instead of two, in [`STL/Dock/Single Extrusion/`](<STL/Dock/Single Extrusion>): docking mount top, docking mount adjuster, docking mount spacer, nozzle blocker mount, arm and cable arm. The cable arm is the same part as in the two-extrusion dock. Its parts are in the [BOM](BOM.md#alternative-single-extrusion-dock). Discord user **barracuda_aaa** reworked the docking mount to make it easier to print, and split out the spacer. Thank you!
 
 ### Changed
 
@@ -19,6 +19,7 @@ All notable changes to the A4T-C hardware are listed here, newest first.
 - **Angled coupling.** The two lower coupling seats are now tilted by 15°.
 - **More forgiving assembly.** Small adjustments across the main body and hotend mounts increase the assembly tolerances.
 - **BOM:** the magnets and the coupling balls need a drop of CA glue (super glue).
+- **STLs are oriented for printing.** Each STL now lies on its largest flat face, centred on the origin and resting on the bed, so it can be sliced as is.
 - **CAD is one full assembly again**, with all hotend variants: [`CAD/A4T-C_Assembly_v5.step.zip`](CAD/A4T-C_Assembly_v5.step.zip). It is zipped because the STEP file is larger than GitHub's 100 MB limit. It also contains the single-extrusion dock and the multicolor covers.
 
 ### Removed
