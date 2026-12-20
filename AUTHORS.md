@@ -2,8 +2,8 @@
 
 ## A4T-C creators
 
-- Michael ([@Slimohan](https://github.com/Slimohan)): co-creator
-- [@cdanisor](https://github.com/cdanisor): co-creator
+- Michael ([@Slimohan](https://github.com/Slimohan))(Slimohan on discord): co-creator
+- Cosmin [@cdanisor](https://github.com/cdanisor) (Yscy on discord): co-creator
 
 ## Contributors
 
