@@ -33,28 +33,44 @@ A toolchanger's power demand is substantial. A typical 200 W power supply **will
 > [!WARNING]
 > **This calculation is for reference only.** You are responsible for calculating your own printer's power requirements using the actual ratings of your parts, and you build and operate your printer **at your own risk**.
 
-Plan for the worst case: **every tool heating at the same time**, as can happen when all tools preheat at the start of a print.
+A heater's rated wattage is its **maximum**. It draws that much only while it heats up, or while it melts plastic at high flow. A parked tool that is already at temperature only replaces the heat it loses to the air, which is a small part of its rating. So in a multi-tool printer, the tools do not all draw full power at the same time, as long as they don't all heat up at the same time.
+
+While printing, the peak load is:
+
+- the **active tool**: full heater power plus its fans;
+- the **next tool**, heating up for the coming tool change: full heater power plus its hotend fan;
+- every other **parked tool**: only its holding power plus its hotend fan.
 
 ```
-Tool load    = number of tools × (heater W + fan W per tool)
-Total load   = tool load + base printer load
-Minimum PSU  = total load × 1.25        (25% safety margin)
+Printing load = active tool (heater W + fan W)
+              + next tool (heater W + hotend fan W)
+              + (number of tools − 2) × (holding W + hotend fan W)
+              + base printer load
+Minimum PSU   = printing load × 1.25        (25% safety margin)
 ```
 
 - **Heater W:** the wattage printed on your heater cartridge. 24 V hotend heaters are commonly 40–60 W, and high-flow heaters can be higher.
-- **Fan W per tool:** the hotend fan plus the part-cooling fan. Volts × amps from the fan's label. High-output blowers can draw 10 W or more.
+- **Holding W:** what a hot, parked tool draws to stay at temperature. It is typically 10–15 W at printing temperature, and less at a lower standby temperature. To measure your own, read the heater's `power` in Klipper (0–1) while the tool is parked and hot, and multiply it by the heater W.
+- **Fan W:** volts × amps from the fan's label. The hotend fan runs whenever the tool is hot, typically 1–2 W. The part-cooling fan runs only on the active tool, and high-output blowers can draw 10 W or more.
 - **Base printer load:** stepper motors, main board(s), host computer, and lights. Use your own figure. 75 W is used below as a placeholder.
 - **Heated bed:** if your bed is a DC bed on the same supply, add its full rated wattage. An AC (mains) bed does not draw from the DC supply.
 
-**Example: 8 tools, 24 V, 60 W heaters, 10 W of fans per tool, AC bed**
+> [!IMPORTANT]
+> This calculation assumes the tools **heat up one or two at a time**, for example at the start of a print. If all tools heat up together, they all draw their full rating at once, which can be more than double the printing load. A supply sized only for printing then overloads, shuts down or resets the boards. Either stagger the preheat in your start macro, or size the supply for all heaters at full power.
+
+**Example: 8 tools, 24 V, 60 W heaters, 2 W hotend fan, 10 W part-cooling fan, AC bed**
 
 | | Calculation | Result |
 | --- | --- | --- |
-| Tool load | 8 × (60 W + 10 W) | 560 W |
+| Active tool | 60 W + 2 W + 10 W | 72 W |
+| Next tool heating up | 60 W + 2 W | 62 W |
+| 6 parked tools at temperature | 6 × (15 W + 2 W) | 102 W |
 | Base printer load | placeholder | 75 W |
-| Total load | 560 W + 75 W | 635 W |
-| Minimum PSU rating | 635 W × 1.25 | **~800 W** |
-| Current at 24 V | 635 W ÷ 24 V | ~26.5 A |
+| Printing load | 72 W + 62 W + 102 W + 75 W | 311 W |
+| Minimum PSU rating | 311 W × 1.25 | **~400 W** |
+| Current at 24 V | 311 W ÷ 24 V | ~13 A |
+
+For comparison, all 8 tools heating up together would draw 8 × 62 W + 75 W = 571 W, about 24 A at 24 V. That needs a ~750 W supply.
 
 The current is why supply size alone isn't enough. Your wiring, connectors, and fuses must also be rated for the current they will carry.
 
