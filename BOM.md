@@ -146,13 +146,35 @@ One more hotend tool.
 
 ## Alternative: single-extrusion dock
 
-The dock in [`STL/Dock/Single Extrusion/`](<STL/Dock/Single Extrusion>) mounts on one extrusion instead of two. If you use it, change these rows in each list above, once per tool. Everything else stays the same, including the screws and T-nuts.
+The dock in [`STL/Dock/Single Extrusion/`](<STL/Dock/Single Extrusion>) mounts on one 2020 extrusion instead of two. If you use it, change these rows in each list above, once per tool:
 
 | Instead of | Use | Notes |
 | --- | --- | --- |
 | 2× D6x6 magnet **or** 4× D6x3 (dock magnets) | 2× D6x3 magnet | Dock magnets, one on each side |
 | Nozzle blocker | 1× silicone plug 1/4" | Example: [Silicone Plugs 1/4"](https://www.amazon.com/dp/B0D573DQP7). It sits in the nozzle blocker mount of the single-extrusion dock |
 | D2F-L microswitch (dock endstop) | D2F-L microswitch **or** A4T-C dock PCB endstop switch | Either one fits the single-extrusion dock |
+| M5x10 FHCS, M5x10 SHCS, M5 T-nuts and M3 T-nuts | The screws, nuts and heat inserts below | These are the fasteners of the two-extrusion dock |
+
+### Single-extrusion dock fasteners
+
+Per tool:
+
+| Qty | Part | Where |
+| ---: | --- | --- |
+| 2 | M5x8 SHCS | Docking mount top to the front face of the extrusion. An M5x10 can bottom out in the extrusion slot |
+| 1 | M5x10 SHCS | Docking mount top to the bottom face of the extrusion |
+| 2 | M5x10 SHCS | Arm to the extrusion, one in the bottom face and one in the back face |
+| 1 | M5x10 FHCS | Cable arm to the back face of the extrusion. Same as in the two-extrusion dock |
+| 6 | M5 T-nut | For the six M5 screws above |
+| 3 | M3x12 SHCS | Docking mount adjuster to the docking mount top, through the side slots. The slots set the dock position |
+| 3 | M3 hex nut | In the adjuster's nut traps, for the three screws above |
+| 2 | M3x12 SHCS | Docking mount spacer to the adjuster, from the top of the adjuster |
+| 2 | M3 hex nut | In the spacer's nut traps, from below |
+| 2 | M3x10 SHCS | Nozzle blocker mount to the adjuster, through the slots at the front of the adjuster |
+| 2 | M3x4x5 heat insert | In the nozzle blocker mount, for the two screws above |
+| 2 | M3x6 SHCS | Dock PCB endstop switch to the adjuster. Only with the PCB |
+| 2 | M3x4x5 heat insert | In the adjuster, for the dock PCB. Only with the PCB |
+| 2 | M2x10 screw | D2F-L microswitch to the adjuster, threaded straight into the plastic. Only with the D2F-L |
 
 ## Notes
 
