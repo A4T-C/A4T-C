@@ -1,8 +1,10 @@
 # A4T-C manual: 3D assembly guide and configurator
 
-**[`A4T-C_configurator.html`](A4T-C_configurator.html)** is an interactive 3D assembly guide and configurator, by z3c0. It is one file and works offline, in English and Romanian.
+**[Open the configurator](https://a4t-c.github.io/A4T-C/)**
 
-**How to open it:** open the file on GitHub, click **Download raw file**, then double-click the downloaded file. It opens in your browser.
+An interactive 3D assembly guide and configurator, by z3c0, in English and Romanian. It is one file ([`index.html`](index.html)) and also works offline.
+
+**To use it offline:** open [`index.html`](index.html) on GitHub, click **Download raw file**, then double-click the downloaded file.
 
 What it does:
 
