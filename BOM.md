@@ -82,18 +82,21 @@ Includes **one hotend**.
 | 2 | M3 DIN562 nut | Hotend nuts for X1C |
 | 1 | M3x10 SHCS | |
 | 4 | M3x5 SHCS | |
-| 4 | M3x8 SHCS | |
+| 4 | M3x8 SHCS | Main module to the carriage |
 | 3 | M3x15 SHCS | |
-| 3 | M3x25 SHCS | |
-| 2 | M3x16 SHCS | |
-| 2 | M5x10 SHCS | |
+| 3 | M3x25 SHCS | Extruder |
+| 2 | M3x16 SHCS | Extruder |
+| 2 | M5x10 SHCS | Dock: docking mount to the extrusion |
 | 3 | M3x8 BHCS | |
 | 2 | M3x16 BHCS, **steel** | Dock. Must be magnetic |
 | 1 | M3x25 BHCS | |
-| 1 | M3x16 BHCS | |
-| 4 | ST D2.5x8 | |
-| 3 | M5x10 FHCS | |
-| 5 | M5 T-nut | |
+| 1 | M3x16 BHCS | Hotend cover for Rapido / TZ V6 / Dragon HF |
+| 1 | M3x12 BHCS | Hotend cover for X1C, instead of the M3x16 BHCS. Add 1× M3x4x5 heat insert in the X1C hotend mount |
+| 4 | ST D2.5x8 | 2510 hotend fan to the hotend cover |
+| 4 | M2x8 SHCS | Lever back to the lever body, threaded straight into the plastic |
+| 4 | M2x8 | 2 per D2F-L microswitch, threaded straight into the plastic |
+| 4 | M5x10 FHCS | Dock: docking mount (1), arm (2), cable arm (1) |
+| 6 | M5 T-nut | Dock |
 | 2 | M3 T-nut | |
 | 2 | M3 hex nut | |
 
@@ -136,12 +139,15 @@ One more hotend tool.
 | 4 | M2.5x10 | Hotend screws for TZ V6 / Dragon HF |
 | 2 | M3x16 SHCS | Hotend screws for X1C |
 | 2 | M3 DIN562 nut | Hotend nuts for X1C |
-| 3 | M5x10 FHCS | |
-| 2 | M5x10 SHCS | |
+| 4 | M5x10 FHCS | Dock: docking mount (1), arm (2), cable arm (1) |
+| 2 | M5x10 SHCS | Dock: docking mount to the extrusion |
 | 3 | M3x8 BHCS | |
 | 2 | M3x16 BHCS, **steel** | Dock. Must be magnetic |
-| 4 | ST D2.5x8 | |
-| 5 | M5 T-nut | |
+| 1 | M3x16 BHCS | Hotend cover for Rapido / TZ V6 / Dragon HF |
+| 1 | M3x12 BHCS | Hotend cover for X1C, instead of the M3x16 BHCS. Add 1× M3x4x5 heat insert in the X1C hotend mount |
+| 4 | ST D2.5x8 | 2510 hotend fan to the hotend cover |
+| 2 | M2x8 | D2F-L microswitch (dock endstop), threaded straight into the plastic |
+| 6 | M5 T-nut | Dock |
 | 2 | M3 T-nut | |
 
 ## Alternative: single-extrusion dock
@@ -174,7 +180,7 @@ Per tool:
 | 2 | M3x4x5 heat insert | In the nozzle blocker mount, for the two screws above |
 | 2 | M3x6 SHCS | Dock PCB endstop switch to the adjuster. Only with the PCB |
 | 2 | M3x4x5 heat insert | In the adjuster, for the dock PCB. Only with the PCB |
-| 2 | M2x10 screw | D2F-L microswitch to the adjuster, threaded straight into the plastic. Only with the D2F-L |
+| 2 | M2x10 | D2F-L microswitch to the adjuster, threaded straight into the plastic. Only with the D2F-L, and instead of the 2× M2x8 for the dock D2F-L in the lists above |
 
 ## Notes
 
