@@ -86,6 +86,7 @@ Includes **one hotend**.
 | 3 | M3x15 SHCS | |
 | 3 | M3x25 SHCS | Extruder |
 | 2 | M3x16 SHCS | Extruder |
+| 1 | M3x16 SHCS + 2× M3 washer (ISO 7089) | Lever: axle of the 623 bearing, one washer on each side of the bearing |
 | 2 | M5x10 SHCS | Dock: docking mount to the extrusion |
 | 3 | M3x8 BHCS | |
 | 2 | M3x16 BHCS, **steel** | Dock. Must be magnetic |
@@ -100,7 +101,7 @@ Includes **one hotend**.
 | 2 | M3 T-nut | |
 | 2 | M3 hex nut | |
 | 2 | M3x20 hex standoff, brass, female-female | Between the EBB36 mount and the motor: each one threads onto the end of a motor screw, and an M3x12 through the top hole of the EBB36 mount goes into it |
-| 1 | M3x8 SHCS + M3 washer (ISO 7089) | Lower ear of the EBB36 mount into the carriage insert; the washer goes in the ~1.15 mm gap between them |
+| 1 | M3x8 SHCS + 2× M3 washer (ISO 7089) | Lower ear of the EBB36 mount into the carriage insert; the washers fill the ~1.15 mm gap between them |
 
 ## Additional toolhead
 
