@@ -185,6 +185,24 @@ Per tool:
 | 2 | M3x4x5 heat insert | In the adjuster, for the dock PCB. Only with the PCB |
 | 2 | M2x10 | D2F-L microswitch to the adjuster, threaded straight into the plastic. Only with the D2F-L, and instead of the 2× M2x8 for the dock D2F-L in the lists above |
 
+## Alternative: Voron Tap
+
+The parts in [`STL/Main Body/Tap/`](<STL/Main Body/Tap>) mount the HGX Lite main body on a Voron Tap instead of a XOL carriage. If you use them, replace the row "4× M3x8 SHCS, main module to the carriage" and the two heat inserts in the top holes of the main module with:
+
+| Qty | Part | Where |
+| ---: | --- | --- |
+| 2 | M3x16 SHCS | Top pair: from the front, through the main module and the Tap carriage adapter, into the Tap. Fit them before the lever, which covers them |
+| 2 | M3x8 SHCS | Lower pair: main module to the Tap |
+| 2 | M3x16 SHCS | Upper pair: main module to the Tap. Only if your Tap has threads in these two holes |
+
+## Optional: wire support
+
+For the hotend mounts ending in `_Nylon`, per tool:
+
+| Qty | Part | Where |
+| ---: | --- | --- |
+| 1 | Nylon filament 2.85 mm, length to suit | Push fit in the 15 mm deep hole in the top of the hotend mount. Tie the hotend and fan wires to it |
+
 ## Notes
 
 1. Which controller you need depends on how your printer is already equipped and on the parts you already have. Each hotend needs its **own** heater output: two or more hotends cannot share one output. See [Before you build](README.md#before-you-build).

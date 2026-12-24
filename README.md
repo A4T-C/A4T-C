@@ -98,6 +98,7 @@ Current version: **BETA v5**. See [CHANGELOG.md](CHANGELOG.md) for what changed.
 | [`STL/Main Body/LGX-HGX v1/Main gear 4mm pin/`](<STL/Main Body/LGX-HGX v1/Main gear 4mm pin>) | Main module and left cover for LGX / HGX v1, main gear on a 4 mm pin |
 | [`STL/Main Body/LGX-HGX v1/Main gear 3mm pin/`](<STL/Main Body/LGX-HGX v1/Main gear 3mm pin>) | Main module and left cover for LGX / HGX v1, main gear on a 3 mm pin |
 | [`STL/Main Body/HGX Lite/`](<STL/Main Body/HGX Lite>) | Main module and left cover with bearing, for the HGX Lite kit |
+| [`STL/Main Body/Tap/`](<STL/Main Body/Tap>) | Main module (HGX Lite) and carriage adapter for a Voron Tap. See [BOM.md](BOM.md#alternative-voron-tap) |
 | [`STL/Dock/`](STL/Dock) | Dock for two extrusions: arm, cable arm, docking mount, nozzle blocker mount |
 | [`STL/Dock/Single Extrusion/`](<STL/Dock/Single Extrusion>) | Dock for a single extrusion: arm, cable arm, docking mount top, docking mount adjuster, docking mount spacer, nozzle blocker mount |
 | [`STL/Hotends/Rapido/`](STL/Hotends/Rapido) | Rapido hotend mount and cover |
@@ -108,6 +109,10 @@ Current version: **BETA v5**. See [CHANGELOG.md](CHANGELOG.md) for what changed.
 | [`STL/Hotends/X1C/Multicolor Covers/`](<STL/Hotends/X1C/Multicolor Covers>) | Multicolor X1C covers T0–T7 (3MF) |
 
 **Main body:** print everything in `Common/`, plus **one** main module / left cover pair: `LGX-HGX v1/Main gear 4mm pin/`, `LGX-HGX v1/Main gear 3mm pin/` (pick the one that matches your main gear's pin), or `HGX Lite/`. The HGX Lite parts replace only the main module and the left cover.
+
+**Voron Tap (HGX Lite only):** print the main module and the carriage adapter from `Tap/` instead of `HGX Lite/Main module Bearing.stl` and `Common/XOL Carriage Adapter v1.stl`.
+
+**Wire support (optional):** the hotend mounts ending in `_Nylon` are the normal mounts with one extra 3 mm hole in the top, for a piece of 2.85 mm nylon filament that holds the tool's wires up.
 
 ## Bill of materials
 
