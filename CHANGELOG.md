@@ -2,6 +2,13 @@
 
 All notable changes to the A4T-C hardware are listed here, newest first.
 
+## Unreleased
+
+### Added
+
+- **Main module and carriage adapter for a Voron Tap** (HGX Lite), in [`STL/Main Body/Tap/`](<STL/Main Body/Tap>). The top pair of screws goes in from the front, through the adapter and into the Tap. The screws are in the [BOM](BOM.md#alternative-voron-tap).
+- **Hotend mounts with a hole for a wire support**, for all three hotends: `Hotend_Mount_Nylon.stl` (Rapido, TZ v6 / Dragon HF) and `Hotend_Mount_X1C_Tight_Nylon.stl`. A piece of 2.85 mm nylon filament pushed into the top holds the tool's wires up. The normal mounts are unchanged.
+
 ## BETA v5
 
 > [!IMPORTANT]
