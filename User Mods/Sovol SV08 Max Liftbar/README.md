@@ -4,7 +4,7 @@ A liftbar for the A4T-C hotend changer on the **Sovol SV08 Max**. A separate 202
 
 Liftbar design by z3c0. A4T-C by Slimohan & cdanisor.
 
-**Status:** printed. Testing on the SV08 Max in progress.
+**Status:** printed and tested on a Sovol SV08 Max.
 
 ## Files
 - `STL/Liftbar/`: the printed liftbar parts, already laid flat for printing.

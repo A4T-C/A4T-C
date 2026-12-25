@@ -4,4 +4,4 @@ Community add-ons and modifications for the A4T-C hotend changer. They are not p
 
 | Mod | Printer | Status |
 |---|---|---|
-| [Sovol SV08 Max Liftbar](Sovol%20SV08%20Max%20Liftbar/) | Sovol SV08 Max | Printed, testing in progress |
+| [Sovol SV08 Max Liftbar](Sovol%20SV08%20Max%20Liftbar/) | Sovol SV08 Max | Printed and tested |
